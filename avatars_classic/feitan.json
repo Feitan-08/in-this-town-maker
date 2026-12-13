@@ -1,0 +1,25 @@
+{
+  "name": "feitan",
+  "role": "copied from sunog354",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#cc8e69",
+    "torso": "#cc8e69",
+    "left_arm": "#cc8e69",
+    "right_arm": "#cc8e69",
+    "left_leg": "#cc8e69",
+    "right_leg": "#cc8e69"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    301820310,
+    7259123616,
+    8995513049,
+    9560383533,
+    10193405910,
+    10369943613,
+    13828134773
+  ],
+  "shirt": 11939725014,
+  "pants": 14610023224
+}

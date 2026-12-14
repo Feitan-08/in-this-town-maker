@@ -18,6 +18,9 @@ DEFAULTS = {
               "edge_voice": "en-US-AndrewNeural", "kokoro_voice": "am_puck", "elevenlabs_voice": "TX3LPaxmHKxFdv7VOQHJ"},
     "blender": "",
     "render_jobs": 3,
+    "main_character": "feitan",
+    "default_res": "540x960",
+    "default_fps": 30,
 }
 
 

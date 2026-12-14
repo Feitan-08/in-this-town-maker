@@ -1,25 +1,22 @@
 {
   "name": "feitan",
-  "role": "copied from sunog354",
-  "height": 1.0,
+  "role": "Feitan Portor from Hunter x Hunter",
+  "height": 0.98,
   "body_colors": {
-    "head": "#cc8e69",
-    "torso": "#cc8e69",
-    "left_arm": "#cc8e69",
-    "right_arm": "#cc8e69",
-    "left_leg": "#cc8e69",
-    "right_leg": "#cc8e69"
+    "head": "#EDCDB4",
+    "torso": "#EDCDB4",
+    "left_arm": "#EDCDB4",
+    "right_arm": "#EDCDB4",
+    "left_leg": "#EDCDB4",
+    "right_leg": "#EDCDB4"
   },
   "face": "assets/generated/faces_classic/neutral.png",
   "accessories": [
-    301820310,
-    7259123616,
-    8995513049,
-    9560383533,
-    10193405910,
-    10369943613,
-    13828134773
+    17702055020,
+    85372248091476,
+    11676872618,
+    78009943303080
   ],
-  "shirt": 11939725014,
-  "pants": 14610023224
+  "shirt": 16708095376,
+  "pants": 16708097350
 }

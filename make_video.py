@@ -246,6 +246,10 @@ def main():
         sys.path.insert(0, ROOT)
         import settings
         a.jobs = str(settings.load().get("render_jobs", 3))
+    sys.path.insert(0, ROOT)
+    import settings as _settings
+    _cfg = _settings.load()
+    _res = _cfg.get("default_res", "540x960")
     if a.cmd == "demo":
         return cmd_demo(a)
     if not a.name:
@@ -257,10 +261,10 @@ def main():
     elif a.cmd == "check":
         cmd_check(a)
     elif a.cmd == "preview":
-        _render(a, ["--res", "540x960", "--samples", "8", "--jobs", "4"])
+        _render(a, ["--res", _res, "--samples", "2", "--jobs", a.jobs])
         subprocess.run([sys.executable, os.path.join(B, "tools", "frame_qc.py"), clip_dir(a.name)])
     elif a.cmd == "final":
-        _render(a, ["--res", "1080x1920", "--samples", "24", "--quality", "final", "--jobs", a.jobs])
+        _render(a, ["--res", _res, "--samples", "4", "--quality", "preview", "--jobs", a.jobs])
     elif a.cmd == "dub":
         cmd_dub(a)
     elif a.cmd == "post":

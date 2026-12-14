@@ -46,6 +46,8 @@ python new_character.py ...                          make a character (see CHARA
 
 Full rules: **bounce/STORY_PIPELINE.md**. Read it before staging a video. The main ones:
 
+- **Main character:** Feitan (`feitan`) is ALWAYS the main character in every story.
+- **Default video quality:** `540x960`, `30fps` for every video (saved in `settings.json`).
 - **Hook:** the rule is visible and something big moves in the first second.
 - **Places:** every line plays in the place it names; backgrounds have extras (`life`); no shot over 3 s.
 - **The picture shows what the line says:** every object, place and action a line names is on screen. `check`
